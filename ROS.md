@@ -6,7 +6,7 @@ This is a quick guide to working with **`ROS`** (in the scope of this project). 
 This is achieved by having multiple decoupled tasks running simultaneously (so-called **Nodes**). These **Nodes** can communicate by posting **Messages** to **Topics** (using the _publisher/subscriber_ model).
 
 ### Getting started (Docker)
-If you've checked out the **`Robocar`** repo, you'll find a script that handles docker for you at **`./setup.bash`**.  
+If you've checked out the **`Robocar`** repo, you'll find a script that handles docker for you at **`./setup.sh`**.  
 This script automatically pulls the **`ros:kinetic-ros-base`** image, mounts your local **`Robocar`** repo at **`/home/Robocar/`** inside the docker container, then launches it.
 
 `IMPORTANT`: If you decided to attach to the docker, immediately run **`source /opt/ros/kinetic/setup.bash`**. This includes all the necessary `ros` commands in your path. Once you're done with your container, simply use **`exit`** to return to your terminal

@@ -10,3 +10,5 @@ If you've checked out the **`Robocar`** repo, you'll find a script that handles 
 This script automatically pulls the **`ros:kinetic-ros-base`** image, mounts your local **`Robocar`** repo at **`/home/Robocar/`** inside the docker container, then launches it.
 
 `IMPORTANT`: Once you start the docker, run **`source /opt/ros/kinetic/setup.bash`**. This includes all the necessary `ros` commands in your path. Once you're done with your container, simply use **`exit`** to return to your terminal
+
+_to be continued_

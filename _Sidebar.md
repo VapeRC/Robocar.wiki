@@ -9,3 +9,5 @@
 
 3. [Dev Tools](https://github.com/VapeRC/Robocar/wiki/Dev-Tools)  
   3.1 [Docker](https://github.com/VapeRC/Robocar/wiki/Dev-Tools#docker)  
+  3.2 [Build Systems](https://github.com/VapeRC/Robocar/wiki/Dev-Tools#build-systems)
+  3.3 [Continous Integration](https://github.com/VapeRC/Robocar/wiki/Dev-Tools#continous-integration)

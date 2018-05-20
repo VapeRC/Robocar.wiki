@@ -1,13 +1,3 @@
-Welcome to the Robocar wiki!
+Welcome to the Vape Robocar wiki. This is where we gather all concrete repo-relevant dev information (outside of documentation). Plans and strategy information is in the respective (internal) Google Docs.
 
-1. [ROS Guide](https://github.com/VapeRC/Robocar/wiki/ROS)  
-  1.1 [What is ROS?](https://github.com/VapeRC/Robocar/wiki/ROS#what-is-ros)  
-  1.2 [ROS Nodes](https://github.com/VapeRC/Robocar/wiki/ROS#ros-nodes)  
-
-2. [Dev Practices](https://github.com/VapeRC/Robocar/wiki/Dev-Practices)  
-  2.1 [Documentation](https://github.com/VapeRC/Robocar/wiki/Dev-Practices#documentation)  
-  2.2 [C++](https://github.com/VapeRC/Robocar/wiki/Dev-Practices#c)  
-  2.2 [Python](https://github.com/VapeRC/Robocar/wiki/Dev-Practices#python)  
-
-3. [Dev Tools](https://github.com/VapeRC/Robocar/wiki/Dev-Tools)  
-  3.1 [Docker](https://github.com/VapeRC/Robocar/wiki/Dev-Tools#docker)  
+If you have any questions, feel free to contact: `**michaelblind21@gmail.com**`

@@ -6,6 +6,8 @@ This script automatically pulls the **`ros:kinetic-ros-base`** image, mounts you
 
 `IMPORTANT:` If you decided to attach to the docker instead, run **`source /opt/ros/kinetic/setup.bash`**. This includes all the necessary **`ros`** commands in your path. Once you're done with your container, simply run **`exit`** to return to your terminal.
 
-## Build Systems (CMake/Catkin)
+## Build Systems
+### CMake/Catkin
 
-## Continous Integration (Travis)
+## Continous Integration
+### Travis CI

@@ -72,11 +72,11 @@ The **`subscribe`** method requires 3 parameters. **`topic_name`** and **`queue_
 same as in **`advertise`**. However, **`subscribe`** doesn't require a template. Instead, you pass
 a callback function with 1 parameter matching the message type of the topic.  
 
-Finally, in the **`main`** method you add **`ros::spin()`**.  
+Finally, in the **`main`** method you add **`ros::spin()`**. 
 This starts listening for messages on an infinite loop (until the Node is closed).  
 Alternatively, you can use **`ros::spinOnce()`** if you only want to listen once.
 
 
-### ROS Messages
+### ROS Messages  
 
 **to be continued**

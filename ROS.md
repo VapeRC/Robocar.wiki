@@ -28,7 +28,7 @@ ros::NodeHandle nh;
 
 First, **`ros::init()`** is pretty straight forward. It starts all the necessary ROS Code, and
 declares the name of our node.  
-Then, **`ros::NodeHandle nh`** initializes a new **`NodeHandle`**. This Handle is what we use to
+Then, **`ros::NodeHandle`** initializes a new **`NodeHandle`**. This Handle is what we use to
 access topics (publish/subscribe).
 
 

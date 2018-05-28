@@ -52,6 +52,29 @@ Be very careful about using this.
 
 
 #### ROS Nodes (C++): Subscribe
+To subscribe to a ROS topic, we register a **`ros::Subscriber`** with the **`NodeHandle`**.
+
+```
+void infer(const vape::Controls& cnt) {
+    ...
+}
+
+int main(int argc, char** argv) {
+    ...
+
+    ros::Subscriber sub = nh.subscribe("/robocar/paths/", 1000, &infer);
+
+    ros::spin();
+}
+```
+
+The **`subscribe`** method requires 3 parameters. **`topic_name`** and **`queue_size`** are the
+same as in **`advertise`**. However, **`subscribe`** doesn't require a template. Instead, you pass
+a callback function with 1 parameter matching the message type of the topic.  
+
+Finally, in the **`main`** method you add **`ros::spin()`**.  
+This starts listening for messages on an infinite loop (until the Node is closed).  
+Alternatively, you can use **`ros::spinOnce()`** if you only want to listen once.
 
 
 ## ROS Messages

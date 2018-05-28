@@ -1,6 +1,6 @@
 This is a quick guide to working with **`ROS`** (in the scope of this project). For more details,
-["A Gentle Introduction to ROS"](https://www.cse.edu/~jokane/agitr/) is a great guide. However, for the most detailed
-and expansive information check out the [official ROS wiki](http://wiki.ros.org/).
+["A Gentle Introduction to ROS"](https://www.cse.sc.edu/~jokane/agitr/) is a great guide. However, 
+for the most detailed and expansive information check out the [official ROS wiki](http://wiki.ros.org/).
 
 
 ### What is ROS?

@@ -3,7 +3,7 @@ This is a quick guide to working with **`ROS`** (in the scope of this project). 
 and expansive information check out the [official ROS wiki](http://wiki.ros.org/).
 
 
-## What is ROS?
+### What is ROS?
 **`ROS := Robot OS`** is an open-source, meta-operating system for robots. It provides many features; however,
 we primarily use it for modularity, message-passing between simultaneous processes, and handy robot packages.  
 
@@ -11,7 +11,7 @@ This is achieved by having multiple decoupled tasks running simultaneously (so-c
 can communicate by posting **Messages** to **Topics** (using the _publisher/subscriber_ model).
 
 
-## ROS Nodes
+### ROS Nodes
 ROS Nodes can be written in either **`C++`** or **`Python`**. Nodes must be defined in the module directory
 (more on this later). This following section will focus on the **`C++`** implementation.  
 
@@ -77,6 +77,6 @@ This starts listening for messages on an infinite loop (until the Node is closed
 Alternatively, you can use **`ros::spinOnce()`** if you only want to listen once.
 
 
-## ROS Messages
+### ROS Messages
 
 **to be continued**

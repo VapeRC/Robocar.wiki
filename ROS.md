@@ -3,7 +3,7 @@ This is a quick guide to working with **`ROS`** (in the scope of this project). 
 and expansive information check out the [official ROS wiki](http://wiki.ros.org/).
 
 
-### What is ROS?
+## What is ROS?
 **`ROS := Robot OS`** is an open-source, meta-operating system for robots. It provides many features; however,
 we primarily use it for modularity, message-passing between simultaneous processes, and handy robot packages.  
 
@@ -11,12 +11,12 @@ This is achieved by having multiple decoupled tasks running simultaneously (so-c
 can communicate by posting **Messages** to **Topics** (using the _publisher/subscriber_ model).
 
 
-### ROS Nodes
+## ROS Nodes
 ROS Nodes can be written in either **`C++`** or **`Python`**. Nodes must be defined in the module directory
 (more on this later). This following section will focus on the **`C++`** implementation.  
 
 
-##### ROS Nodes (C++): Basics
+#### ROS Nodes (C++): Basics
 At the top of your file, **`#include <ros/ros.h>`**. This includes the **`roscpp`** library which provides all
 functionality required for publishing, subscribing, logging and many other relevant tasks.  
 Each node needs to have the following initialization code in its **`main`** method:
@@ -32,7 +32,7 @@ Then, **`ros::NodeHandle nh`** initializes a new **`NodeHandle`**. This Handle i
 access topics (publish/subscribe).
 
 
-##### ROS Nodes (C++): Publish
+#### ROS Nodes (C++): Publish
 In order to publish to a channel in ROS, you need to create a Publisher. This is done through
 the **`NodeHandle`** we obtained earlier. For example:
 
@@ -51,9 +51,9 @@ This value should be large enough to prevent messages being lost, but not too la
 Be very careful about using this.
 
 
-##### ROS Nodes (C++): Subscribe
+#### ROS Nodes (C++): Subscribe
 
 
-### ROS Messages
+## ROS Messages
 
 **to be continued**
